@@ -88,7 +88,8 @@ export default {
       links: [
         { label: 'GitHub', url: 'https://github.com/rspepe/' },
         { label: 'Qiita', url: 'https://qiita.com/rspepe/' },
-        { label: 'Steam', url: 'https://store.steampowered.com/app/5081400/HOSHIKUI/' }
+        { label: 'Steam', url: 'https://store.steampowered.com/app/5081400/HOSHIKUI/' },
+        { label: 'itch.io', url: 'https://rspepe.itch.io/' }
       ],
       projects: [
         {
